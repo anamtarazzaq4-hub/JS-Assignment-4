@@ -1,0 +1,115 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(90deg in oklch, oklch(92.13% 0.0344 25.31) 0.0%, oklch(74.02% 0.1199 8.40) 33.3%, oklch(50.00% 0.1295 350.79) 66.7%, oklch(27.95% 0.0799 325.43) 100.0%);
+
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    position: relative;
+    box-sizing: border-box;
+    background: white;
+    padding: 40px 30px;
+    width: 100%;
+    max-width: 430px;
+    text-align: center;
+    border-radius: 15px;
+    transition: transform .4s ease;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.container:hover{
+    transform: translateY(-4px);
+}
+
+.line{
+    position: absolute;
+    background:  oklch(27.95% 0.0799 325.43);
+    transition: all .4s ease;
+}
+
+.top{
+   inset: 0 auto auto 0;
+   width: 0;
+   height: 2px;
+}
+
+.right{
+    inset: 0 0 auto auto;
+    width: 2px;
+    height: 0;
+    transition-delay: .15s;
+}
+
+.bottom{
+    inset: auto 0 0 auto;
+    width: 0;
+    height: 2px;
+    transition-delay: .3s;
+}
+
+.left{
+    inset: auto auto 0 0;
+    width: 2px;
+    height: 0;
+    transition-delay: .45s;
+}
+
+.container:hover .top, .container:hover .bottom {
+    width: 100%;
+}
+
+.container:hover .right, .container:hover .left {
+    height: 100%;
+}
+
+
+h1 {
+    color:  oklch(27.95% 0.0799 325.43);
+    margin-bottom: 15px;
+    font-size: 28px;
+    font-style:bold;
+     
+}
+
+p {
+    color: #666;
+    margin-bottom: 25px;
+}
+
+button {
+    background: oklch(29.546% 0.084 325.502);
+    color: white;
+    border: none;
+    padding: 14px 25px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: oklch(23.754% 0.05686 325.694);
+    transform: translateY(-2px);
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 30px 20px;
+    }
+
+    h1 {
+        font-size: 23px;
+    }
+}
